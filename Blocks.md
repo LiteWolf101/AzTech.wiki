@@ -11,7 +11,7 @@ Ancient bricks are crafted from ancient stone. They have no special function.
 ***
 **Ancient Chiseled Bricks**<br>
 ![ancient_chiseled_bricks](https://cdn.discordapp.com/attachments/425743369277276182/535418380379881472/ancient_chiseled_bricks.png)<br>
-Ancient bricks are crafted from ancient bricks. They have no special function.
+Ancient chiseled bricks are crafted from ancient bricks. They have no special function.
 ***
 **Ancient Cobblestone**<br>
 ![ancient_cobblestone](https://cdn.discordapp.com/attachments/425743369277276182/535418419336577025/ancient_cobblestone.png)<br>
@@ -96,3 +96,30 @@ These blocks naturally appear in the overworld and drop rune shards of their res
 **Redstone -> Rune Translator**<br>
 ![r_to_R_translator](https://cdn.discordapp.com/attachments/425743369277276182/535418967859396620/redstone_to_rune_translator.png)<br>
 When powered with redstone, this block emits rune power to adjacent blocks.
+***
+**Rune Block**<br>
+![rune_block](https://cdn.discordapp.com/attachments/425743369277276182/535418991712403457/rune_blocks.png)<br>
+These blocks are crafted from 9 rune shards of their respective color and can be used for crafting the various AzTech blocks.
+***
+**Rune Line**<br>
+![rune_line](https://cdn.discordapp.com/attachments/425743369277276182/535419010947481600/rune_line.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+This block functions like a wire when powered with rune power. It is used to power other AzTech blocks that require rune power.
+***
+**Slaughtive Rune**<br>
+![slaughtive_rune](https://cdn.discordapp.com/attachments/425743369277276182/535419040865320960/slaughtive_rune.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+This block has 7 states. Every time a specified mob is killed within the region of this block, it increases a stage. On the final stage, it emits rune power and makes a noise.
+***
+**Temple Mirror**<br>
+![temple_mirror](https://cdn.discordapp.com/attachments/425743369277276182/535419072477921290/temple_mirror.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+The temple mirror reflects laser beams depending on which way the mirror is facing.
+***
+**Temple Rune Block**<br>
+![temple_rune_block](https://cdn.discordapp.com/attachments/425743369277276182/535419091616268319/temple_rune_blocks.png)<br>
+The temple rune blocks are quite expensive blocks that emit a little bit of light and particles. They just look really cool and fancy.
+***
+**Temple Stone Blocks**<br>
+![temple_stone_blocks](https://cdn.discordapp.com/attachments/425743369277276182/535419114840260608/temple_stone_bricks.png)<br>
+The temple stone blocks come in four variants: stone, bricks, chiseled bricks and cracked bricks. They are commonly found in Eye dungeons.
