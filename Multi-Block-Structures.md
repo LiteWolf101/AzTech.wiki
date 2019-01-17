@@ -18,3 +18,9 @@ Your portal should now be constructed.
 **AzTech Huts**<br>
 ![aztech_hut](https://cdn.discordapp.com/attachments/425743369277276182/535403059686146070/2019-01-16_02.27.08.png)<br>
 Huts naturally spawn in the AzTech dimension. Inside contains a chest with some loot and a lantern. They are somewhat rare to find by default.
+***
+**Eye Dungeons**<br>
+![aztech_basic_dungeon_1](https://cdn.discordapp.com/attachments/425743369277276182/535406720021692437/basic_dungeon_1.png)<br>
+![aztech_basic_dungeon_2](https://cdn.discordapp.com/attachments/425743369277276182/535406761893691392/basic_dungeon_2.png)<br>
+_Screenshots taken inside of the dungeon_<br>
+Eye dungeons are dungeons that naturally spawn in the AzTech dimension and are filled with rooms containing mob spawners, mazes and other various puzzles. The Eye dungeon contains 3 floors: the top floor, the bottom floor and the boss room. The boos room contains the Ultimate Eye boss that the player must defeat to gain its loot. This dungeon is a little difficult and going in with iron or diamond armour with a decent sword is recommended.
