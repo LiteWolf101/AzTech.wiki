@@ -64,3 +64,35 @@ The door rune disappears when an adjacent keyhole rune is activated. The keyhole
 **Empower Rune**<br>
 ![empower_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418762183049238/empower_rune.png)<br>
 The empower rune has two states: red is when it gives hostile creatures a resistance buff and blue is when it gives the player a resistance buff. The area of effect is indicated by the little redstone particle square it makes.
+***
+**Enemy Emitter Rune**<br>
+![enemy_emitter_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418798199537674/enemy_emitter_rune.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+The enemy emitter rune emits hostile mobs periodically when powered with rune power.
+***
+**Geoluminecent Obelisk**<br>
+![geoluminecent_obelisk](https://cdn.discordapp.com/attachments/425743369277276182/535418820391600148/geolum_obelisk.png)<br>
+_Boy! That's a long name!_<br>
+This block just looks cool and fancy and emits light.
+***
+**Insertive Rune**<br>
+![insertive_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418837097512961/insertive_rune.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+The insertive rune emits rune power when the specified item in it is placed inside.
+***
+**Lantern**<br>
+![lantern](https://cdn.discordapp.com/attachments/425743369277276182/535418863979069450/lantern.png)<br>
+This block also looks cool and fancy and emits light. It is commonly found in aztech structures.
+***
+**Objector Rune**<br>
+![objector_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418899445973002/objector_rune.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+The objector rune changes state when a laser beam hits its input face. On the opposite face, it emits rune power.
+***
+**Rune Shard Ore**<br>
+![rune_shard_ore](https://cdn.discordapp.com/attachments/425743369277276182/535418940365733888/overworld_ores.png)<br>
+These blocks naturally appear in the overworld and drop rune shards of their respective colors.
+***
+**Redstone -> Rune Translator**<br>
+![r_to_R_translator](https://cdn.discordapp.com/attachments/425743369277276182/535418967859396620/redstone_to_rune_translator.png)<br>
+When powered with redstone, this block emits rune power to adjacent blocks.
