@@ -14,3 +14,7 @@ _The image above is a portal in mid-construction._
 5. On top of the aztech portal, place an ancient chiseled stone block
 6. On top of the ancient chiseled stone block, place a white temple rune block
 Your portal should now be constructed.
+***
+**AzTech Huts**<br>
+![aztech_hut](https://cdn.discordapp.com/attachments/425743369277276182/535403059686146070/2019-01-16_02.27.08.png)<br>
+Huts naturally spawn in the AzTech dimension. Inside contains a chest with some loot and a lantern. They are somewhat rare to find by default.
