@@ -1,8 +1,8 @@
 # Multi-Block Structures
 
 **AzTech Portal Construct**<br>
-AzTech portals naturally spawn in the overworld and in the AzTech dimension. Walking through it will teleport you to the overworld at the same exact coordinates and vice versa in the AzTech dimesion.(_Might possibly change in the future._) Breaking any of the temple stone blocks or obelisks will return it to it's basic state. Break the portal in the center and it will blow up in a big explosion of death. This multiblock can only be created in creative mode.<br>
 ![aztech_portal_spawn](https://cdn.discordapp.com/attachments/425743369277276182/535400980213399571/natural_portal.png)<br>
+AzTech portals naturally spawn in the overworld and in the AzTech dimension. Walking through it will teleport you to the overworld at the same exact coordinates and vice versa in the AzTech dimesion.(_Might possibly change in the future._) Breaking any of the temple stone blocks or obelisks will return it to it's basic state. Break the portal in the center and it will blow up in a big explosion of death. This multiblock can only be created in creative mode.<br>
 
 **Creating the AzTech Portal**<br>
 ![aztech_portal_construct](https://cdn.discordapp.com/attachments/425743369277276182/503503328018432001/unknown.png)<br>
