@@ -1,12 +1,16 @@
 # Multi-Block Structures
 
 **AzTech Portal Construct**<br>
-![aztech_portal_construct](https://cdn.discordapp.com/attachments/425743369277276182/503503328018432001/unknown.png)<br>
+AzTech portals naturally spawn in the overworld and in the AzTech dimension. Walking through it will teleport you to the overworld at the same exact coordinates and vice versa in the AzTech dimesion.(_Might possibly change in the future._) Breaking any of the temple stone blocks or obelisks will return it to it's basic state. Break the portal in the center and it will blow up in a big explosion of death. This multiblock can only be created in creative mode.<br>
+![aztech_portal_spawn](https://cdn.discordapp.com/attachments/425743369277276182/535400980213399571/natural_portal.png)<br>
 
+**Creating the AzTech Portal**<br>
+![aztech_portal_construct](https://cdn.discordapp.com/attachments/425743369277276182/503503328018432001/unknown.png)<br>
+_The image above is a portal in mid-construction._
 1. In the center, build a 3x3 square of temple stone blocks
 2. Going two blocks out from the corners of the square, place a temple stone block
 3. On top of the temple stone blocks in the corners, place a geoluminescent obelisk
 4. In the center, place an aztech portal
 5. On top of the aztech portal, place an ancient chiseled stone block
 6. On top of the ancient chiseled stone block, place a white temple rune block
-Your portal should now be constructed. Should you build this in the aztech dimension, it'll teleport you to the overworld at the same exact coordinates and vice versa. Breaking any of the temple stone blocks or obelisks will return it to it's basic state. Break the portal in the center and... well, you don't wanna find out. This multiblock can only be created in creative mode.
+Your portal should now be constructed.
