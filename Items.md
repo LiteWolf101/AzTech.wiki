@@ -1,7 +1,7 @@
 # AzTech Items
 
 ***
-![aztech_badge](https://cdn.discordapp.com/attachments/425743369277276182/496204411853340682/unknown.png)<br>
+![aztech_badge](https://cdn.discordapp.com/attachments/425743369277276182/535382354240471040/aztech_badge.png)<br>
 **AzTech Badge**<br>
 Wanna look fancy? Or just wanna have something useless to hold in your hand? Introducing the new AzTech badge! Enjoy showing off to your friends this cool item that totally isn't a placeholder for an icon!
 
