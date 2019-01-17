@@ -29,7 +29,7 @@ Ancient dry mud can be found in the AzTech dimension. It has no special function
 **Ancient Laser**<br>
 ![ancient_laser](https://cdn.discordapp.com/attachments/425743369277276182/535418516497760266/ancient_laser.png)<br>
 _This block is currently a work in progress and doesn't function correctly._<br>
-When powered with a block that emits rune power, the ancient laser fires a beam that sets entities on fire. in the direction it's facing. The laser is also able to be reflected by the temple mirror. 
+When powered with a block that emits rune power, the ancient laser fires a beam that sets entities on fire in the direction it's facing. The laser is also able to be reflected by the temple mirror. 
 ***
 **Ancient Muddy Bricks**<br>
 ![ancient_muddy_bricks](https://cdn.discordapp.com/attachments/425743369277276182/535418542984790017/ancient_muddy_bricks.png)<br>
@@ -38,3 +38,29 @@ Ancient muddy bricks can be found in the AzTech dimension. They have no special 
 **Ancient Rock**<br>
 ![ancient_rock](https://cdn.discordapp.com/attachments/425743369277276182/535418571375771661/ancient_rock.png)<br>
 Ancient rock can be found in the AzTech dimension. It has no special function.
+***
+**Ancient Stone**<br>
+![ancient_stone](https://cdn.discordapp.com/attachments/425743369277276182/535418603743346688/ancient_stone.png)<br>
+Ancient Stone can be found in the AzTech dimension. It can be used to craft ancient bricks.
+***
+**AzTech Ancient Ores**<br>
+![aztech_ores](https://cdn.discordapp.com/attachments/425743369277276182/535418629911740416/aztech_ores.png)<br>
+These ores are found only in the AzTech dimension and function as their overworld equivalents.
+***
+**AzTech Portal**<br>
+![aztech_portal](https://cdn.discordapp.com/attachments/425743369277276182/535418661197053952/aztech_portal.png)<br>
+This is the aztech portal block used in building the aztech portal multiblock.
+***
+**Detector Rune**<br>
+![detector_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418714657521674/detector_rune.png)<br>
+_This block is currently a work in progress and doesn't function correctly._<br>
+This block silently emits rune power when a player walks over it.
+***
+**Door Rune and Keyhole Rune**<br>
+![door_and_keyhole_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418735662465024/door_and_keyhole_rune.png)<br>
+_These blocks are currently a work in progress and don't function correctly._<br>
+The door rune disappears when an adjacent keyhole rune is activated. The keyhole rune emits rune power and makes adjacent door runes disappear when activated with a temple key.
+***
+**Empower Rune**<br>
+![empower_rune](https://cdn.discordapp.com/attachments/425743369277276182/535418762183049238/empower_rune.png)<br>
+The empower rune has two states: red is when it gives hostile creatures a resistance buff and blue is when it gives the player a resistance buff. The area of effect is indicated by the little redstone particle square it makes.
